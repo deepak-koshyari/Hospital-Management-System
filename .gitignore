@@ -1,0 +1,78 @@
+# ========================
+# Environment & Secrets
+# ========================
+.env
+.env.*
+!.env.example
+!env.example
+
+# ========================
+# Dependencies
+# ========================
+
+# Backend (root)
+node_modules/
+
+# Frontend (Create React App)
+frontend/node_modules/
+
+# ========================
+# Build Outputs
+# ========================
+
+# React CRA production build
+frontend/build/
+
+# ========================
+# Uploads (User-generated files)
+# ========================
+# Never commit real uploads — keep the folder but ignore contents
+uploads/*
+!uploads/.gitkeep
+
+# ========================
+# Logs
+# ========================
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+lerna-debug.log*
+
+# ========================
+# Runtime / OS
+# ========================
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ========================
+# Editor & IDE
+# ========================
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# ========================
+# Testing & Coverage
+# ========================
+coverage/
+.nyc_output/
+frontend/coverage/
+
+# ========================
+# Scratch / Local Dev Scripts
+# ========================
+scratch/
+
+# ========================
+# Misc
+# ========================
+.cache/
+.parcel-cache/
+*.pem
